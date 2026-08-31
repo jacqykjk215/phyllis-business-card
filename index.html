@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital business card for Phyllis Fong, Managing Director, AP Cosmetics Corporation Sdn Bhd.">
+  <title>Phyllis Fong | Managing Director</title>
+  <style>
+    :root {
+      --red: #ed1c24;
+      --black: #111111;
+      --muted: #666666;
+      --line: #e9e9e9;
+      --soft: #f7f7f7;
+      --white: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #f3f3f3;
+      color: var(--black);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 520px;
+      min-height: 100vh;
+      margin: 0 auto;
+      background: var(--white);
+      padding: 42px 28px 34px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 48px;
+    }
+
+    .brand img {
+      width: min(210px, 62%);
+      height: auto;
+      display: block;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .name {
+      margin: 0;
+      font-size: clamp(31px, 8vw, 42px);
+      line-height: 1.05;
+      letter-spacing: -0.035em;
+      font-weight: 700;
+    }
+
+    .position {
+      margin: 11px 0 0;
+      font-size: 16px;
+      line-height: 1.5;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .company {
+      margin: 3px 0 0;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--black);
+    }
+
+    .accent {
+      width: 34px;
+      height: 3px;
+      background: var(--red);
+      margin: 24px auto 0;
+    }
+
+    .contact-list {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 26px;
+    }
+
+    .contact-item {
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      padding: 17px 0;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .contact-item + .contact-item {
+      border-top: 1px solid var(--line);
+    }
+
+    .icon {
+      flex: 0 0 38px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--soft);
+      display: grid;
+      place-items: center;
+      color: var(--red);
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .contact-copy {
+      min-width: 0;
+    }
+
+    .label {
+      display: block;
+      margin-bottom: 2px;
+      font-size: 11px;
+      line-height: 1.3;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #888888;
+      font-weight: 600;
+    }
+
+    .value {
+      display: block;
+      font-size: 15px;
+      line-height: 1.45;
+      overflow-wrap: anywhere;
+    }
+
+    .actions {
+      display: grid;
+      gap: 11px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      min-height: 52px;
+      border-radius: 7px;
+      padding: 13px 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      transition: transform .15s ease, opacity .15s ease;
+      cursor: pointer;
+    }
+
+    .button:active {
+      transform: scale(.985);
+    }
+
+    .button-primary {
+      background: var(--red);
+      color: var(--white);
+      border: 1px solid var(--red);
+    }
+
+    .button-secondary {
+      background: var(--white);
+      color: var(--black);
+      border: 1px solid #d8d8d8;
+    }
+
+    .address {
+      padding: 19px 18px;
+      background: var(--soft);
+      border-radius: 8px;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .address .label {
+      margin-bottom: 7px;
+    }
+
+    .address-text {
+      font-size: 14px;
+      line-height: 1.55;
+      color: #444444;
+    }
+
+    .address-hint {
+      display: inline-block;
+      margin-top: 9px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    footer {
+      margin-top: auto;
+      padding-top: 36px;
+      text-align: center;
+      color: #999999;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
+    @media (min-width: 521px) {
+      .page {
+        min-height: auto;
+        margin: 24px auto;
+        border-radius: 14px;
+        box-shadow: 0 10px 35px rgba(0,0,0,.08);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <div class="brand">
+      <img src="IN2IT-logo.png" alt="IN2IT">
+    </div>
+
+    <section class="intro">
+      <h1 class="name">Phyllis Fong</h1>
+      <p class="position">Managing Director</p>
+      <p class="company">AP Cosmetics Corporation Sdn Bhd</p>
+      <div class="accent" aria-hidden="true"></div>
+    </section>
+
+    <section class="contact-list" aria-label="Contact details">
+      <a class="contact-item" href="tel:+60166268479">
+        <span class="icon" aria-hidden="true">⌕</span>
+        <span class="contact-copy">
+          <span class="label">Phone</span>
+          <span class="value">+60 16-626 8479</span>
+        </span>
+      </a>
+
+      <a class="contact-item" href="mailto:phyllis@apcosmetics.com.my">
+        <span class="icon" aria-hidden="true">@</span>
+        <span class="contact-copy">
+          <span class="label">Email</span>
+          <span class="value">phyllis@apcosmetics.com.my</span>
+        </span>
+      </a>
+
+      <a class="contact-item" href="https://www.in2it.com.my/" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">↗</span>
+        <span class="contact-copy">
+          <span class="label">Website</span>
+          <span class="value">www.in2it.com.my</span>
+        </span>
+      </a>
+    </section>
+
+    <section class="actions">
+      <button class="button button-primary" type="button" onclick="saveContact()">
+        SAVE CONTACT
+      </button>
+
+      <a class="button button-secondary" href="https://wa.me/60166268479" target="_blank" rel="noopener">
+        WHATSAPP
+      </a>
+    </section>
+
+    <a class="address" href="https://www.google.com/maps/search/?api=1&query=Novus+Business+Park+Glenmarie%2C+No.+29%2C+Jalan+Pemaju+U1%2F15%2C+Seksyen+U1%2C+40150+Shah+Alam%2C+Selangor%2C+Malaysia" target="_blank" rel="noopener">
+      <span class="label">Office</span>
+      <span class="address-text">
+        Novus Business Park Glenmarie<br>
+        No. 29, Jalan Pemaju U1/15, Seksyen U1<br>
+        40150 Shah Alam, Selangor, Malaysia
+      </span>
+      <span class="address-hint">OPEN IN MAPS →</span>
+    </a>
+
+    <footer>
+      AP Cosmetics Corporation Sdn Bhd
+    </footer>
+  </main>
+
+  <script>
+    function saveContact() {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Fong;Phyllis;;;",
+        "FN:Phyllis Fong",
+        "ORG:AP Cosmetics Corporation Sdn Bhd",
+        "TITLE:Managing Director",
+        "TEL;TYPE=WORK,VOICE:+60166268479",
+        "EMAIL;TYPE=WORK:phyllis@apcosmetics.com.my",
+        "URL:https://www.in2it.com.my/",
+        "ADR;TYPE=WORK:;;No. 29, Jalan Pemaju U1/15, Seksyen U1;Shah Alam;Selangor;40150;Malaysia",
+        "END:VCARD"
+      ].join("\r\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "Phyllis-Fong.vcf";
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+  </script>
+</body>
+</html>
